@@ -1,5 +1,6 @@
 ### This program was created by @TomerGamerTV (with the assistance of of some gpt *~~cough~~*) to make the logging job of morphers easier.
-**In this tutorial I will show you how to install and run this program.** This program should work on other OSs but I didn't test it...**
+**In this tutorial I will show you how to install and run this program.** 
+_(This program should work on other OSs but I didn't test it...)_
 
 ### Requirements:
 - A working terminal
