@@ -1,2 +1,19 @@
-### This program was created by @TomerGamerTV (with the assistance of of some gpt *~~cough~~*) to make the logging job of morphers easier.
-**Here you will find  2 links to two different tutorials, one using Python which works on every system, and one only for Windows.** 
+# Welcome to the Morpher Shift Manager home page!
+
+This program was created by **@TomerGamerTV** (with the assistance of some GPT magic 🤓) to simplify the logging process for morphers.
+
+## Tutorials and Manuals
+
+1. **Python Tutorial**:
+   - Learn how to use the Python version of the shift manager, which is compatible with all systems.
+   - Tutorial Link
+
+2. **Windows EXE Tutorial**:
+   - Discover how to use the Windows EXE version of the shift manager, specifically designed for Windows operating systems.
+   - Tutorial Link
+
+3. **User Manual**:
+   - Detailed instructions and documentation for using the shift manager effectively.
+   - Manual Link
+
+Feel free to explore the tutorials and get started with efficient logging! 🚀
