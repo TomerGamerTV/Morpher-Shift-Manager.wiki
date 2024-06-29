@@ -17,7 +17,7 @@ Choose a location to save the downloaded file. I recommend your desktop or docum
 Congratulations! You've successfully installed the program! 🥳
 
 ## Step 4: How to Use
-Refer to the User Manual to learn how to use the program effectively. Alternatively, you can simply follow the prompts.
+Refer to the [User Manual](https://github.com/TomerGamerTV/Morpher-Shift-Manager/wiki/User-Manual) to learn how to use the program effectively. Alternatively, you can simply follow the prompts.
 
 ---
 
