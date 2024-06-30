@@ -35,9 +35,5 @@ You have a few options:
 
 Congratulations on successfully downloading the Morpher Shift Manager! 🥳
 
-
----
-
-*Disclaimer: I'm not responsible if the program breaks, fails to save your logs, or if any mistakes occur during the process. While I've done my best to ensure it works perfectly, some factors are beyond my control. If you encounter issues or have suggestions, feel free to submit a new issue [here](https://github.com/TomerGamerTV/Morpher-Shift-Manager/issues/new/choose). And if you plan to use it elsewhere, please contact me first.*
-
-**To update the program, visit [HERE](https://github.com/TomerGamerTV/Morpher-Shift-Manager/issues/new/choose), download the latest version, and replace your current file.**
+## Updating:
+To update the program, click [HERE](https://github.com/TomerGamerTV/Morpher-Shift-Manager/issues/new/choose), download the latest version, and replace your current file.
